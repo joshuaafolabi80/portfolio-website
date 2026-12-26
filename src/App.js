@@ -8,7 +8,7 @@ import Works from './pages/Works';
 import Contact from './pages/Contact';
 import AgenticAI from './pages/AgenticAI';
 import AgenticAIDetailPage from './pages/AgenticAIDetailPage';
-import ProjectDetail from './pages/ProjectDetail'; // <-- ADD THIS IMPORT
+import ProjectDetail from './components/ProjectDetail'; // <-- FIXED PATH HERE
 import './App.css';
 
 function App() {
@@ -21,8 +21,8 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/cv" element={<CV />} />
             <Route path="/works" element={<Works />} />
-            <Route path="/works/exceptional-reader" element={<ProjectDetail />} /> {/* NEW */}
-            <Route path="/works/aquaguess" element={<ProjectDetail />} /> {/* NEW */}
+            <Route path="/works/exceptional-reader" element={<ProjectDetail />} />
+            <Route path="/works/aquaguess" element={<ProjectDetail />} />
             <Route path="/agentic-ai" element={<AgenticAI />} />
             <Route path="/agentic-ai/:id" element={<AgenticAIDetailPage />} />
             <Route path="/contact" element={<Contact />} />
