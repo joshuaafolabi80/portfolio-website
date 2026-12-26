@@ -39,7 +39,7 @@ const Works = () => {
       category: "Game Development",
       tech: "Unity, C#, Blender",
       imageUrl: "https://res.cloudinary.com/dnc3s4u7q/image/upload/v1770825440/game_dev_v5ax50.png",
-      link: "#" // No live link yet
+      link: "#"
     },
     {
       id: 5,
@@ -48,8 +48,30 @@ const Works = () => {
       category: "Agentic Automation",
       tech: "Make.com, Clearbit API, Google Apps Script",
       imageUrl: "https://res.cloudinary.com/dnc3s4u7q/image/upload/v1777039619/FULL_SCENARIO_kdrdxm.png",
-      link: "/agentic-ai", // Navigates to your Agentic AI gallery page
-      isInternalLink: true // Custom flag to handle internal navigation
+      link: "/agentic-ai",
+      isInternalLink: true
+    },
+    // --- NEW PROJECT 1: THE EXCEPTIONAL READER ---
+    {
+      id: 6,
+      title: "The Exceptional Reader",
+      description: "Smart study app. Listen to any text/PDF/DOCX with a professional audio player, generate assignment portfolios, and auto-archive your materials.",
+      category: "EdTech App",
+      tech: "React, Vercel, PWA",
+      imageUrl: "/images/exceptional-reader-gallery.png",
+      link: "/works/exceptional-reader",
+      isInternalLink: true
+    },
+    // --- NEW PROJECT 2: AQUAGUESS 3D GAME ---
+    {
+      id: 7,
+      title: "AquaGuess 3D Adventure",
+      description: "Fun, interactive 3D guessing game with 200+ catalogue items, 7 rounds, music selection, and full offline support.",
+      category: "3D Web Game",
+      tech: "TypeScript, Vite, Firebase, Three.js",
+      imageUrl: "/images/aquaguess-gallery.jpg",
+      link: "/works/aquaguess",
+      isInternalLink: true
     }
   ];
 
@@ -64,13 +86,13 @@ const Works = () => {
       <div className="row">
         {works.map((work) => (
           work.isInternalLink ? (
-            // Render as internal Link for the Agentic AI card
+            // Render as internal Link for internal navigation cards
             <div className="col-md-6 col-lg-3 mb-4" key={work.id}>
               <Link to={work.link} className="text-decoration-none">
                 <div className="work-card shadow-sm h-100">
                   <div className="work-image-container">
-                    <img 
-                      src={work.imageUrl} 
+                    <img
+                      src={work.imageUrl}
                       alt={work.title}
                       className="img-fluid"
                       style={{ width: '100%', height: '200px', objectFit: 'cover' }}
@@ -91,7 +113,7 @@ const Works = () => {
                     </div>
                     <div className="mt-3 text-center">
                       <span className="btn btn-sm btn-outline-primary">
-                        View AI Automation Details →
+                        View Project Details →
                       </span>
                     </div>
                   </div>
@@ -105,7 +127,7 @@ const Works = () => {
         ))}
       </div>
 
-      {/* Project Statistics - Update the count to 5+ */}
+      {/* Project Statistics - Updated to 7+ */}
       <div className="row mt-5 pt-5">
         <div className="col-lg-8 mx-auto">
           <div className="card shadow-sm border-0" style={{ backgroundColor: 'var(--light-bg)' }}>
@@ -114,25 +136,25 @@ const Works = () => {
               <div className="row text-center">
                 <div className="col-6 col-md-3 mb-4">
                   <div className="p-3">
-                    <h3 className="mb-1" style={{ color: 'var(--accent-orange)' }}>5+</h3> {/* Updated from 4+ to 5+ */}
+                    <h3 className="mb-1" style={{ color: 'var(--accent-orange)' }}>7+</h3>
                     <p className="mb-0 text-muted">Projects</p>
                   </div>
                 </div>
                 <div className="col-6 col-md-3 mb-4">
                   <div className="p-3">
-                    <h3 className="mb-1" style={{ color: 'var(--accent-orange)' }}>4</h3> {/* Updated from 3 to 4 */}
+                    <h3 className="mb-1" style={{ color: 'var(--accent-orange)' }}>4</h3>
                     <p className="mb-0 text-muted">Web Apps</p>
                   </div>
                 </div>
                 <div className="col-6 col-md-3 mb-4">
                   <div className="p-3">
-                    <h3 className="mb-1" style={{ color: 'var(--accent-orange)' }}>1</h3>
-                    <p className="mb-0 text-muted">Game Project</p>
+                    <h3 className="mb-1" style={{ color: 'var(--accent-orange)' }}>2</h3>
+                    <p className="mb-0 text-muted">Game Projects</p>
                   </div>
                 </div>
                 <div className="col-6 col-md-3 mb-4">
                   <div className="p-3">
-                    <h3 className="mb-1" style={{ color: 'var(--accent-orange)' }}>1</h3> {/* New stat for AI/Automation */}
+                    <h3 className="mb-1" style={{ color: 'var(--accent-orange)' }}>1</h3>
                     <p className="mb-0 text-muted">AI Automation</p>
                   </div>
                 </div>
@@ -142,7 +164,7 @@ const Works = () => {
         </div>
       </div>
 
-      {/* Technologies Used - Add Make.com and related tools */}
+      {/* Technologies Used */}
       <div className="row mt-5">
         <div className="col-lg-10 mx-auto">
           <h4 className="text-center mb-4" style={{ color: 'var(--primary-blue)' }}>Technologies I Work With</h4>
@@ -159,9 +181,15 @@ const Works = () => {
             <span className="badge bg-primary p-3">C#</span>
             <span className="badge bg-primary p-3">Python</span>
             <span className="badge bg-primary p-3">Netlify</span>
-            <span className="badge bg-primary p-3">Make.com</span> {/* New */}
-            <span className="badge bg-primary p-3">Clearbit API</span> {/* New */}
-            <span className="badge bg-primary p-3">Google Apps Script</span> {/* New */}
+            <span className="badge bg-primary p-3">Make.com</span>
+            <span className="badge bg-primary p-3">Clearbit API</span>
+            <span className="badge bg-primary p-3">Google Apps Script</span>
+            <span className="badge bg-primary p-3">TypeScript</span>
+            <span className="badge bg-primary p-3">Vite</span>
+            <span className="badge bg-primary p-3">Firebase</span>
+            <span className="badge bg-primary p-3">Three.js</span>
+            <span className="badge bg-primary p-3">Vercel</span>
+            <span className="badge bg-primary p-3">PWA</span>
           </div>
         </div>
       </div>
@@ -172,16 +200,16 @@ const Works = () => {
           Interested in my work? Let's collaborate on your next project!
         </p>
         <div className="d-flex flex-column flex-md-row justify-content-center gap-3">
-          <a 
-            href="https://github.com/joshuaafolabi80" 
+          <a
+            href="https://github.com/joshuaafolabi80"
             className="btn btn-dark btn-lg"
-            target="_blank" 
+            target="_blank"
             rel="noopener noreferrer"
           >
             <i className="fab fa-github me-2"></i>
             View My GitHub
           </a>
-          <Link to="/contact" className="btn btn-custom btn-lg"> {/* Changed from <a> to <Link> */}
+          <Link to="/contact" className="btn btn-custom btn-lg">
             <i className="fas fa-paper-plane me-2"></i>
             Contact Me
           </Link>
